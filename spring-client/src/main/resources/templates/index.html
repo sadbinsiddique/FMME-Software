@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>FMME Spring Client</title>
+</head>
+<body>
+<h1>FMME Emotion Capture</h1>
+
+<form th:action="@{/emotions}" th:object="${emotionForm}" method="post">
+    <div>
+        <label for="label">Label</label>
+        <input id="label" type="text" th:field="*{label}" />
+        <span th:if="${#fields.hasErrors('label')}" th:errors="*{label}"></span>
+    </div>
+
+    <div>
+        <label for="intensity">Intensity (0-100)</label>
+        <input id="intensity" type="number" th:field="*{intensity}" min="0" max="100" />
+        <span th:if="${#fields.hasErrors('intensity')}" th:errors="*{intensity}"></span>
+    </div>
+
+    <button type="submit">Submit</button>
+</form>
+
+<h2>Recorded Emotions</h2>
+<ul>
+    <li th:if="${#lists.isEmpty(emotions)}">No data yet.</li>
+    <li th:each="emotion : ${emotions}">
+        <span th:text="${emotion.id}"></span>
+        -
+        <span th:text="${emotion.label}"></span>
+        (
+        <span th:text="${emotion.intensity}"></span>
+        )
+    </li>
+</ul>
+</body>
+</html>
