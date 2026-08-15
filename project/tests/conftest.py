@@ -8,7 +8,7 @@ from sqlalchemy.pool import StaticPool
 
 import src.database as db_module
 from src.database import Base, get_db
-from src.main import app
+from project.src.app import app
 from src.users.models import User  # noqa: F401
 
 

@@ -1,6 +1,6 @@
-import pydantic 
+import pydantic
 import uvicorn
-from project.src.app import app # type: ignore
+from project.src.app import app
 
 pydantic.arbitrary_types_allowed = True
 

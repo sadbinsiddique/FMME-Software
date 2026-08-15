@@ -1,9 +1,9 @@
 from fastapi import HTTPException, status
 
-from src.core.security import create_access_token, verify_password
-from src.users.models import User
-from src.auth.repository import AuthRepository
-from src.users.schemas import UserLogin
+from ..core.security import create_access_token, verify_password
+from ..users.models import User
+from .repository import AuthRepository
+from ..users.schemas import UserLogin
 
 
 class AuthService:

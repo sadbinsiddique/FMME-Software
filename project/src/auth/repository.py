@@ -1,6 +1,6 @@
 from sqlalchemy.orm import Session
 
-from src.users.models import User
+from ..users.models import User
 
 
 class AuthRepository:

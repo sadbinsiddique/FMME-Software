@@ -1,9 +1,9 @@
 from fastapi import HTTPException, status
 
-from src.core.security import hash_password, verify_password
-from src.users.models import User
-from src.users.repository import UserRepository
-from src.users.schemas import UserCreate, UserUpdate
+from ..core.security import hash_password, verify_password
+from .models import User
+from .repository import UserRepository
+from .schemas import UserCreate, UserUpdate
 
 
 class UserService:

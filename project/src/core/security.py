@@ -4,7 +4,7 @@ from typing import Any
 import bcrypt
 from jose import jwt
 
-from src.core.config import settings
+from .config import settings
 
 
 def hash_password(password: str) -> str:
