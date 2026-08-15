@@ -20,6 +20,8 @@ dependencies = [
     "bump-pydantic>=0.8.0",
     "psycopg2",
     "kafka-python==2.0.2",
+    "pytest",
+    "alembic",
 ]
 
 [project.scripts]
